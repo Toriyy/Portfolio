@@ -1,4 +1,4 @@
-# Portifolio
+# Portfolio
 
 Personal portfolio website created to showcase my projects, skills, and growth throughout my Associate Degree in Systems Analysis and Development (ADS).
 
