@@ -1,38 +1,66 @@
 # Portifolio
 
-Este repositório contém meu portfólio pessoal e acompanha minha evolução durante a graduação, reunindo meus projetos, estudos e experiências com desenvolvimento de software.
+Personal portfolio website created to showcase my projects, skills, and growth throughout my Associate Degree in Systems Analysis and Development (ADS).
+
+This project will be continuously developed and improved as I learn new concepts, technologies, and development practices.
+
+🛠️ Technologies
+
+Currently used:
+
+HTML5
+CSS3
+Git
+GitHub
 
 
-📈 Evolução
+🎯 Goals
+Build my first personal portfolio.
+Practice Web Development.
+Learn and apply HTML and CSS.
+Use Git for version control.
+Document my growth as a developer.
+Showcase projects developed throughout my degree.
 
-Estrutura inicial em HTML
+📈 Progress
 
-Estilização com CSS
+The project will be developed gradually:
 
-Design responsivo
+Create the initial project
 
-JavaScript
+Build the HTML structure
 
-Projetos em Python
+Add CSS styling
 
-Projetos em Java
+Make the website responsive
 
-Projetos em C
+Add JavaScript
 
-Projetos com SQL
+Add personal projects
 
-Desenvolvimento Backend
+Add Python projects
 
-Spring Boot
+Add Java projects
 
-🛠️ Desenvolvimento
+Add C projects
 
-Este projeto é desenvolvido gradualmente utilizando Git para controle de versão e GitHub para hospedagem do repositório.
+Add Backend projects
 
-📜 Licença
+Deploy the portfolio
 
-O código deste projeto pode ser utilizado, estudado e modificado para fins pessoais e educacionais, de acordo com os termos da licença presente neste repositório.
+🔗 Links
+GitHub: Coming soon
+Instagram: Coming soon
+LinkedIn: Coming soon
 
-O uso comercial, venda ou redistribuição comercial do código não são permitidos.
+📜 License
 
-Fotos, informações pessoais, identidade visual, textos pessoais e outros conteúdos de caráter pessoal presentes neste repositório não estão incluídos na permissão de uso do código.
+The source code of this project may be used, studied, and modified for personal and educational purposes, according to the terms of the license included in this repository.
+
+Commercial use, commercial redistribution, and selling the source code are not permitted.
+
+Personal photographs, personal information, visual identity, personal texts, and other personal content included in this project are not covered by the code license.
+
+Project under development 🚧
+
+Created and developed by Toriyy
